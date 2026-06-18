@@ -24,25 +24,30 @@ Visualizations
 
 1. Total Revenue by Branch
 
-Show Image
+
+<img width="736" height="378" alt="Bar Chart for total revenue of Mandaly, Naypyitaw and Yangon" src="https://github.com/user-attachments/assets/04c4a7fe-e112-4d87-9fbd-307986085461" />
+
 
 A PivotTable-driven bar chart comparing total revenue across the three branches. Naypyitaw leads with $107,993, ahead of Yangon ($103,013) and Mandalay ($102,875) — Mandalay and Yangon are nearly tied, while Naypyitaw pulls noticeably ahead.
 
 2. Customer Rating Distribution
 
-Show Image
+<img width="660" height="443" alt="Histogram ratings" src="https://github.com/user-attachments/assets/4641441e-c1b2-44e9-8885-91b9ece41a25" />
+
 
 A histogram grouping all 974 customer ratings into bins of 0.75 points, spanning the full 4–10 scale. Ratings are fairly evenly spread across the range with no strong skew, and the bin from 6.25–7 holds the most responses — consistent with an average rating of 6.97.
 
 3. Payment Method Share
 
-Show Image
+<img width="524" height="425" alt="Pie Chart of cash, credit card and ewallet" src="https://github.com/user-attachments/assets/e2257cdb-20cb-4e28-a980-47369930557c" />
+
 
 A pie chart breaking down total revenue by how customers paid. E-wallet (35%) and Cash (34%) are nearly tied for the largest share, with Credit Card trailing at 31%.
 
 4. Quantity vs. Total Bill
 
-Show Image
+<img width="605" height="435" alt="Scatter plot of Quantity over Sales" src="https://github.com/user-attachments/assets/ee276246-8105-419a-b06f-49b652a49091" />
+
 
 A scatter plot of items purchased (Quantity) against the resulting transaction total (Sales), with a linear trendline. The relationship is positively correlated (r ≈ 0.70) — as expected, buying more items tends to produce a larger bill, though unit price differences across product lines create plenty of spread around the trendline.
 
